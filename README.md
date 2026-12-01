@@ -16,3 +16,5 @@
 <hr>
 <img width="1200" height="675" alt="monstergamestore" src="https://raw.githubusercontent.com/gabrieldmonteiro/projects-thumbnails/main/monstergamestore.png" />
 <hr>
+<img width="1200" height="675" alt="my-obs-minimal" src="https://raw.githubusercontent.com/gabrieldmonteiro/projects-thumbnails/main/my-obs-minimal.png" />
+<hr>
