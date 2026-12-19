@@ -24,3 +24,5 @@
 <hr>
 <img width="1200" height="675" alt="reelstool" src="https://raw.githubusercontent.com/gabrieldmonteiro/projects-thumbnails/main/reelstool.png" />
 <hr>
+<img width="1200" height="675" alt="game-events" src="https://raw.githubusercontent.com/gabrieldmonteiro/projects-thumbnails/main/game-events.png" />
+<hr>
